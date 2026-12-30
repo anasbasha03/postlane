@@ -1,0 +1,67 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env.*
+!.env.example
+!.env.*.example
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+.local/
+*.log
+
+# Installation secrets, provider credentials and private keys
+*.dpapi
+*.dpapi.*
+demo-access.json
+credentials.json
+credentials-*.json
+client_secret*.json
+token.json
+tokens.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local databases, mailbox exports and recovery archives
+.n8n/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.dump
+*.backup
+*.sql.gz
+*.eml
+*.mbox
+*.pst
+*.ost
+backups/
+logs/
+*.zip
+*.7z
+
+# Machine-specific editor settings and temporary files
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+.DS_Store

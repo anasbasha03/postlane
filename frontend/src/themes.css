@@ -1,0 +1,227 @@
+:root {
+  color-scheme: light;
+}
+.new-message {
+  margin: auto;
+  width: min(700px, calc(100vw - 28px));
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  color: var(--dark);
+  border: 1px solid var(--line);
+}
+.new-message::backdrop { background: rgb(0 0 0 / 55%); }
+.compose-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.new-message fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.compose-recipients { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.new-message textarea { min-height: 180px; resize: vertical; }
+.new-message .send-confirm { display: block; overflow-wrap: anywhere; }
+.new-message .send-confirm button { margin: 6px 8px 0 0; }
+@media (max-width: 600px) { .compose-recipients { grid-template-columns: 1fr; gap: 0; } }
+.theme-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.theme-switch select {
+  padding: 7px 10px;
+}
+.login-page > .theme-switch {
+  position: fixed;
+  right: 24px;
+  top: 20px;
+  z-index: 10;
+}
+.topbar {
+  gap: 16px;
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 64px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.category-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.category-actions button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.analysis-help {
+  font-size: 12px;
+  line-height: 1.6;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --green: #74c7aa;
+  --dark: #e6f3ee;
+  --line: #38504b;
+  --muted: #b4c9c0;
+  color: #e6f3ee;
+  background: #101b1a;
+}
+[data-theme="dark"] body,
+[data-theme="dark"] .shell,
+[data-theme="dark"] .main,
+[data-theme="dark"] .login-form {
+  background: #101b1a;
+  color: #e6f3ee;
+}
+[data-theme="dark"]
+  :is(
+    .sidebar,
+    .topbar,
+    .panel,
+    .mail-panel,
+    .reader,
+    .stats > div,
+    .workspace,
+    .mail-tools,
+    .pagination,
+    .reader-toolbar,
+    .list-caption,
+    .compose
+  ) {
+  background: #192a27;
+  color: #e6f3ee;
+  border-color: var(--line);
+}
+[data-theme="dark"] :is(input, textarea, select, .search, .secondary) {
+  background: #12221f;
+  color: #edf6f1;
+  border-color: #496158;
+}
+[data-theme="dark"]
+  :is(.mail-row, .rule, .profile, .assign, .compose-footer, .reader-heading) {
+  border-color: var(--line);
+}
+[data-theme="dark"] .mail-row {
+  background: #192a27;
+  color: #e6f3ee;
+  transition: none;
+}
+[data-theme="dark"] .mail-row.selected {
+  border-left-color: #74c7aa;
+}
+[data-theme="dark"]
+  :is(
+    .mail-row.selected,
+    nav button.active,
+    nav button:hover,
+    .interpretation,
+    .reply-history,
+    .private-card
+  ) {
+  background: #263e34;
+  color: #e7f5de;
+}
+[data-theme="dark"]
+  :is(
+    .tag,
+    .tags span,
+    .local-badge,
+    .workspace-avatar,
+    .sender-avatar,
+    .user-avatar,
+    .mini-icon
+  ) {
+  background: #30473c;
+  color: #e0f1d6;
+}
+[data-theme="dark"]
+  :is(.tag-amber, .amber-count, .mini-icon.amber, .sample-note) {
+  background: #49391e;
+  color: #f4d49a;
+}
+[data-theme="dark"]
+  :is(
+    .muted,
+    .eyebrow,
+    .nav-label,
+    small,
+    .mail-copy p,
+    .mail-meta time,
+    .list-caption,
+    .footer,
+    .email-body,
+    .interpretation p,
+    .interpretation dd,
+    .rule p,
+    .integration p,
+    .conversation,
+    .secure-note,
+    .ai-label,
+    .assign label,
+    .reader-toolbar,
+    .settings-link,
+    .category-name,
+    .topbar,
+    .mail-tools,
+    .pagination
+  ) {
+  color: #b9cfc3;
+}
+[data-theme="dark"]
+  :is(h1, h2, h3, strong, .mail-meta strong, .interpretation strong) {
+  color: #edf7f1;
+}
+[data-theme="dark"] .primary {
+  background: #78cfae;
+  color: #10251b;
+}
+[data-theme="dark"] .primary:hover {
+  background: #98e1c5;
+}
+[data-theme="dark"] .error {
+  background: #462c2c;
+  color: #ffd0c9;
+}
+[data-theme="dark"] .success {
+  background: #214534;
+  color: #c7f3d6;
+}
+[data-theme="dark"] .login-story {
+  background: #16382e;
+  color: #effbf1;
+}
+[data-theme="dark"] .brand {
+  color: #ecf7ed;
+}
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: #a6bfb0;
+}
+[data-theme="dark"]
+  :is(
+    nav button,
+    nav button span,
+    .interpretation button,
+    .interpretation dt,
+    .stats > div > span
+  ) {
+  color: #bfdac9;
+}
+[data-theme="dark"] :is(.interpretation, .private-card, .tag) {
+  border-color: #496158;
+}
+@media (max-width: 700px) {
+  .theme-switch {
+    font-size: 11px;
+  }
+  .topbar > span {
+    display: none;
+  }
+  .topbar {
+    justify-content: space-between;
+  }
+  .login-page > .theme-switch {
+    right: 16px;
+    top: 16px;
+  }
+}
